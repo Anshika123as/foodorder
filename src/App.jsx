@@ -22,7 +22,7 @@
 // export default App;
 
 // import {BrowserRouter as Router, Routes, Route} from 'react-router-dom';
-import { HashRouter,Routes,Route} from "react-router-dom";
+import { Routes,Route} from "react-router-dom";
 
 import { Toaster } from 'react-hot-toast';
 import Home from './Pages/Home';
@@ -32,7 +32,7 @@ import './App.css'
 const App = () => {
   return (
     <>
-    <HashRouter basename="/foodorder">
+    
   {/* routes */}
 
       
@@ -43,7 +43,7 @@ const App = () => {
         </Routes>
         <Toaster/>
       
-      </HashRouter>
+      
       
     </>
   );
